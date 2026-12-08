@@ -10745,7 +10745,7 @@
         "change_amount": -695.0,
         "change_percent": -0.69,
         "previous_price": 101070.0,
-        "saved_at": "2026-12-08T12:19:13"
+        "saved_at": "2026-12-08T13:19:02"
       },
       "铝": {
         "name": "铝",
@@ -10757,9 +10757,9 @@
         "change_amount": -400.0,
         "change_percent": -1.82,
         "previous_price": 21940.0,
-        "saved_at": "2026-12-08T12:19:13"
+        "saved_at": "2026-12-08T13:19:02"
       }
     }
   },
-  "updated_at": "2026-12-08T12:19:13"
+  "updated_at": "2026-12-08T13:19:02"
 }
