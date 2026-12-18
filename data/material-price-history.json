@@ -10941,7 +10941,33 @@
         "previous_price": 19840.0,
         "saved_at": "2026-12-17T08:30:23"
       }
+    },
+    "2026-12-18": {
+      "铜": {
+        "name": "铜",
+        "display_name": "长江 1#电解铜",
+        "price": 96340.0,
+        "unit": "元/吨",
+        "source": "长江有色现货均价",
+        "source_url": "https://www.cjys.net/price",
+        "change_amount": 680.0,
+        "change_percent": 0.71,
+        "previous_price": 95660.0,
+        "saved_at": "2026-12-18T07:05:47"
+      },
+      "铝": {
+        "name": "铝",
+        "display_name": "长江 铝A00",
+        "price": 19940.0,
+        "unit": "元/吨",
+        "source": "长江有色现货均价",
+        "source_url": "https://www.cjys.net/price",
+        "change_amount": 60.0,
+        "change_percent": 0.3,
+        "previous_price": 19880.0,
+        "saved_at": "2026-12-18T07:05:47"
+      }
     }
   },
-  "updated_at": "2026-12-17T08:30:23"
+  "updated_at": "2026-12-18T07:05:47"
 }
